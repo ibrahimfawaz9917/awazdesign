@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katalog LKBB Awaz Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a garment maker's lookbook that makes a school team picture itself on the field
+   IDEA the printed seragam lookbook a tailor hands over: maroon cover, gold braid trim, photos framed like proof prints
+   PICTURE a full-width mosaic of real teams wearing the costumes, straight under the title
+   COLOUR maroon #6b1022 cover band, white pages, braid gold #d9a83a accent, near-black ink
+   TYPE Saira Condensed (parade-banner lettering) + Plus Jakarta Sans
+   LAYOUT laptop: title row then 3-photo mosaic; phone: title, one big photo, two small, then sections stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141012);--ink:light-dark(#1d1416,#f3ecec);--soft:light-dark(#5b4a4e,#c9b9bc);--tile:light-dark(#f4efee,#221b1d);--line:light-dark(#e7dddd,#3a2f32);--mar:#6b1022;--mar2:#4d0a17;--gold:#d9a83a;--goldtext:light-dark(#8a6512,#e6bd5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h3{font-size:22px;font-weight:600}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn:focus-visible,.card:focus-visible,.navl a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn.wa{background:#1f9d55;color:#fff}
+.btn.wa:hover{background:#178246}
+.btn.ghost{border-color:color-mix(in srgb,#fff 55%,transparent);color:#fff}
+.btn.ghost:hover{background:color-mix(in srgb,#fff 12%,transparent)}
+.btn svg{width:20px;height:20px;flex:none}
+/* top bar + cover */
+.cover{background:var(--mar);color:#fff;position:relative}
+.cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(135deg,var(--gold) 0 10px,#b8892a 10px 20px)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:16px max(5vw,16px);position:sticky;top:0;z-index:5;background:var(--mar2)}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:26px;text-decoration:none;color:#fff;letter-spacing:.01em}
+.brand i{width:34px;height:34px;border-radius:8px;background:var(--gold);color:var(--mar2);display:grid;place-items:center;font-style:normal;font-size:22px}
+.navl{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:600;font-size:15px}
+.navl a{text-decoration:none;opacity:.9;padding:6px 0}
+.navl a:hover{opacity:1;color:var(--gold)}
+.hero{padding:clamp(28px,4vw,56px) max(5vw,16px) clamp(40px,5vw,72px)}
+.hhead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:28px}
+.hero h1{font-size:clamp(42px,6.4vw,80px)}
+.hero h1 span{display:block;font-weight:600;font-size:.42em;color:var(--gold);letter-spacing:.02em;margin-bottom:8px}
+.hero p{margin:0 0 20px;font-size:17px;color:#f2dfe2;max-width:46ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.mosaic{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;height:clamp(360px,46vw,560px)}
+.mosaic .card{height:100%}
+.mosaic .card:first-child{grid-row:span 2}
+.card{position:relative;border-radius:14px;overflow:hidden;background:var(--tile);cursor:zoom-in;border:0;padding:0;text-align:left;color:inherit;font:inherit;width:100%;display:block}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover img{transform:scale(1.04)}
+.cap{position:absolute;left:10px;bottom:10px;right:10px;width:fit-content;max-width:calc(100% - 20px);background:rgba(20,10,12,.82);color:#fff;font-size:14px;font-weight:600;padding:6px 12px;border-radius:8px;line-height:1.35}
+/* features */
+.intro{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:32px 64px;align-items:center}
+.intro .card{aspect-ratio:4/5}
+.intro .lead{color:var(--soft);margin:14px 0 0;max-width:52ch;font-size:17px}
+.feat{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:28px}
+.feat div{border-top:3px solid var(--gold);padding-top:16px}
+.feat p{margin:8px 0 0;color:var(--soft)}
+.feat b{display:block;font-family:"Saira Condensed",sans-serif;font-size:24px;line-height:1.1}
+/* section headers */
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:28px}
+.sh p{margin:0;color:var(--soft);max-width:52ch}
+/* field gallery */
+.field{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.field .card{aspect-ratio:4/3}
+/* sketch to sewn */
+.proof{background:var(--tile)}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 16px}
+.st{margin:0;display:flex;flex-direction:column;gap:10px}
+.st .card{aspect-ratio:3/4}
+.st.big{grid-column:span 2}
+.st.big .card{aspect-ratio:auto;flex:1;min-height:260px;background:#7d7d7d}
+.st.big .card img{position:absolute;inset:0;object-fit:contain}
+.st.big.g .card{background:#97958c}
+.st figcaption{font-size:15px;font-weight:600;line-height:1.4;display:flex;gap:10px;align-items:baseline}
+.st figcaption b{flex:none;background:var(--mar);color:#fff;border-radius:6px;padding:0 8px;font-family:"Saira Condensed",sans-serif;font-weight:600}
+.sub{margin:44px 0 18px;padding-top:28px;border-top:1px solid var(--line)}
+.note{background:var(--bg);border-radius:14px;padding:22px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.note p{margin:10px 0 0;color:var(--soft);font-size:15px}
+/* design catalogue */
+.designs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;grid-auto-flow:dense}
+.designs .card{aspect-ratio:4/5;background:#fff;border:1px solid var(--line)}
+.designs .card img{object-fit:contain;padding:10px}
+.designs .card.w{grid-column:span 2}
+.designs .card.w,.designs .card.t{aspect-ratio:16/10}
+@media(min-width:901px){.designs .card.w{aspect-ratio:auto}.designs .card.w img{position:absolute;inset:0}.designs .card.t{aspect-ratio:4/5}}
+.designs .num{position:absolute;top:10px;left:10px;background:var(--mar);color:#fff;font-family:"Saira Condensed",sans-serif;font-weight:600;font-size:15px;padding:2px 10px;border-radius:6px}
+/* order steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;background:var(--tile);border-radius:14px;padding:22px 20px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#3a2605;font-family:"Saira Condensed",sans-serif;font-weight:800;font-size:22px;margin-bottom:14px}
+.steps p{margin:6px 0 0;color:var(--soft);font-size:15px}
+.cta{background:var(--mar);color:#fff;position:relative}
+.cta::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:repeating-linear-gradient(135deg,var(--gold) 0 10px,#b8892a 10px 20px)}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px 48px;align-items:center}
+.cta p{color:#f2dfe2;margin:12px 0 0;max-width:52ch}
+.contact{background:var(--mar2);border-radius:16px;padding:24px;display:grid;gap:14px}
+.contact dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-size:15px}
+.contact dt{color:var(--gold);font-weight:700}
+.contact dd{margin:0;overflow-wrap:anywhere}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:20;background:rgba(12,6,8,.94);display:none;grid-template-rows:minmax(0,1fr) auto;padding:56px 16px 16px}
+.lb.on{display:grid}
+.lb img{margin:auto;max-height:100%;max-width:100%;object-fit:contain;border-radius:8px}
+.lb .lbc{color:#fff;text-align:center;padding:12px 60px 0;font-weight:600}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:24px;cursor:pointer}
+.lb button:hover,.lb button:focus-visible{background:var(--gold);color:#3a2605;outline:none}
+.lb .x{top:8px;right:12px}
+.lb .pv{left:12px;top:50%}
+.lb .nx{right:12px;top:50%}
+@media(max-width:900px){
+.hhead{grid-template-columns:minmax(0,1fr)}
+.intro{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px}
+.sk{grid-template-columns:repeat(2,minmax(0,1fr))}
+.st.big .card{aspect-ratio:16/12;flex:none}
+
+.designs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.designs .card.t{grid-column:span 2}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cta .wrap{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+.navl{display:none}
+.mosaic{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;height:auto}
+.mosaic .card{aspect-ratio:4/3;height:auto}
+.mosaic .card:first-child{grid-row:auto;grid-column:span 2}
+.intro,.field,.steps{grid-template-columns:minmax(0,1fr)}
+.intro .card{aspect-ratio:4/5;max-height:520px}
+.st figcaption{font-size:14px}
+.designs .card.w{grid-column:span 2}
+.cap{font-size:13px}
+.mosaic .card:not(:first-child) .cap{display:none}
+.designs .card:not(.w):not(.t) .cap{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card img{transition:none}.card:hover img{transform:none}}
+</style>
+</head>
+<body>
+<header class="cover">
+  <nav class="top" aria-label="Navigasi">
+    <a class="brand" href="#"><i>A</i>Awaz Design</a>
+    <div class="navl"><a href="#lapangan">Di lapangan</a><a href="#proses">Sketsa ke jahitan</a><a href="#desain">Koleksi desain</a><a href="#pesan">Cara pesan</a></div>
+  </nav>
+  <div class="hero">
+    <div class="wrap">
+      <div class="hhead">
+        <h1><span>Katalog kostum LKBB · Konveksi Awaz Design</span>Kostum yang bikin pasukanmu tampil gagah dari barisan pertama</h1>
+        <div>
+          <p>Kami merancang dan menjahit kostum lomba baris-berbaris sesuai warna dan karakter tim: dari sketsa, bordir, epolet, sampai tali kur.</p>
+          <div class="acts">
+            <a class="btn wa js-wa" href="#pesan"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>Konsultasi via WhatsApp</a>
+            <a class="btn ghost" href="#desain">Lihat koleksi desain</a>
+          </div>
+        </div>
+      </div>
+      <div class="mosaic" id="mosaic"></div>
+    </div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap intro">
+    <div id="model"></div>
+    <div>
+      <h2>Detail yang membuat pasukan tampil beda</h2>
+      <p class="lead">Juri melihat kekompakan dari jarak jauh dan kerapian dari dekat. Karena itu setiap kostum kami kerjakan sampai ke detail terkecilnya.</p>
+      <div class="feat">
+        <div><b>Desain custom</b><p>Warna, logo, dan nama pasukan disesuaikan dengan identitas sekolah. Sketsa depan dan belakang dikirim sebelum produksi.</p></div>
+        <div><b>Detail yang terlihat juri</b><p>Bordir motif, epolet rumbai, kancing, sabuk, dan tali kur dikerjakan rapi supaya kompak saat formasi.</p></div>
+        <div><b>Satu set lengkap</b><p>Jas, celana atau rok, dan topi dalam satu paket, untuk putra maupun putri.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="lapangan" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><h2>Sudah dipakai tim di lapangan</h2><p>Foto asli tim yang tampil dengan kostum jahitan Awaz Design. Klik foto untuk melihat lebih besar.</p></div>
+    <div class="field" id="field"></div>
+  </div>
+</section>
+
+<section class="band proof" id="proses">
+  <div class="wrap">
+    <div class="sh"><h2>Dari sketsa sampai siap kirim: seragam SAKTI</h2><p>Satu pesanan kami ikuti dari awal sampai akhir. Warna, bordir, dan detail di sketsa dibawa utuh ke kain, lalu dijahit untuk seluruh anggota tim.</p></div>
+    <div class="sk" id="sakti"></div>
+    <h3 class="sub">Contoh lain: model hijau tua dan kuning</h3>
+    <div class="sk" id="other"></div>
+  </div>
+</section>
+
+<section class="band" id="desain">
+  <div class="wrap">
+    <div class="sh"><h2>Koleksi desain kostum</h2><p>Pilih salah satu sebagai titik awal, lalu kami sesuaikan warna, motif, dan potongannya untuk tim Anda.</p></div>
+    <div class="designs" id="designs"></div>
+  </div>
+</section>
+
+<section class="band" id="pesan" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><h2>Cara pesan kostum</h2><p>Empat langkah dari obrolan pertama sampai kostum siap dipakai latihan.</p></div>
+    <ol class="steps">
+      <li><h3>Konsultasi</h3><p>Ceritakan jumlah anggota, warna sekolah, dan jadwal lomba lewat WhatsApp.</p></li>
+      <li><h3>Desain &amp; revisi</h3><p>Kami buat sketsa depan dan belakang. Revisi sampai tim dan pelatih setuju.</p></li>
+      <li><h3>Ukur &amp; produksi</h3><p>Kirim daftar ukuran tiap anggota, lalu kostum dijahit dan dibordir.</p></li>
+      <li><h3>Kirim</h3><p>Kostum dicek satu per satu, dikemas, lalu dikirim atau diambil.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap">
+    <div>
+      <h2>Siapkan kostum untuk lomba berikutnya</h2>
+      <p>Kirim nama sekolah, jumlah anggota, dan tanggal lomba. Kami bantu pilih desain yang paling cocok untuk pasukan Anda.</p>
+    </div>
+    <div class="contact">
+      <dl>
+        <dt>WhatsApp</dt><dd id="waText">0856-2076-712</dd>
+        <dt>Instagram</dt><dd><a href="https://www.instagram.com/awaz.design/">@awaz.design</a></dd>
+        <dt>TikTok</dt><dd><a href="https://www.tiktok.com/@awaz.design">@awaz.design</a></dd>
+      </dl>
+      <a class="btn wa js-wa" href="#pesan"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Chat untuk pesan</a>
+    </div>
+  </div>
+</section>
+
+<footer><span>© 2026 Konveksi Awaz Design</span><span>Instagram &amp; TikTok @awaz.design · WA 0856-2076-712</span></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto diperbesar">
+  <img id="lbImg" alt="">
+  <div class="lbc" id="lbCap"></div>
+  <button class="x" id="lbX" aria-label="Tutup">✕</button>
+  <button class="pv" id="lbP" aria-label="Sebelumnya">‹</button>
+  <button class="nx" id="lbN" aria-label="Berikutnya">›</button>
+</div>
+
+<script>
+{
+// Isi nomor WhatsApp di sini, format internasional tanpa + (contoh 6281234567890)
+const WA = "628562076712";
+const WA_MSG = "Halo Awaz Design, saya ingin konsultasi kostum LKBB.";
+
+const hero = [
+  ["tim-biru-marun","Biru royal dan marun dengan tali kur emas"],
+  ["tim-hitam-emas-rok","Hitam emas, epolet rumbai dan bordir naga"],
+  ["tim-kuning","Kuning emas dengan rok hitam dan topi jambul"]
+];
+const field = [
+  ["tim-hitam-emas","Hitam emas dengan sabuk silang putih, saat formasi lomba"],
+  ["tim-lomba","Hitam rumbai emas, celana putih, boots bertali"],
+  ["tim-abu-merah","Abu tua dengan aksen merah dan emas"],
+  ["tim-biru-merah","Biru dan merah dengan kerah emas"]
+];
+const designs = [
+  ["desain-hitam-emas","Hitam dan kuning emas, versi putra dan putri","w"],
+  ["desain-kuning","Kuning terang dengan bordir hitam",""],
+  ["desain-marun-putih","Marun dan putih gading, gaya kadet",""],
+  ["desain-marun-hitam","Marun dan hitam dengan aksen emas","w"],
+  ["desain-taruna","Marun putih gaya taruna, celana dan rok","t"],
+  ["desain-hijau-krem","Hijau tua dan krem, motif tribal emas",""],
+  ["desain-biru-jubah","Biru dengan jubah hitam dan epolet emas",""]
+];
+const all = [];
+const card = (it, extra) => {
+  const i = all.push(it) - 1;
+  return `<button class="card ${extra||""}" data-i="${i}" aria-label="Perbesar: ${it[1]}"><img src="img/${it[0]}.jpg" alt="${it[1]}" decoding="async">${/\bd\b/.test(extra||"")?"":`<span class="cap">${it[1]}</span>`}</button>`;
+};
+document.getElementById("mosaic").innerHTML = hero.map(h => card(h)).join("");
+document.getElementById("field").innerHTML = field.map(h => card(h)).join("");
+
+document.getElementById("model").innerHTML = card(["model-coklat","Seragam cokelat dengan bordir emas dan epolet rumbai"]);
+
+const fig = (it, step, cls) => `<figure class="st ${cls||""}">${card(it,"d")}<figcaption><b>${step}</b>${it[1]}</figcaption></figure>`;
+document.getElementById("sakti").innerHTML = [
+  [["sakti-sketsa","Sketsa desain, tampak depan dan belakang"],"Sketsa","big"],
+  [["sakti-depan","Jadi: tampak depan dengan nama pasukan"],"Jahit"],
+  [["sakti-belakang","Jadi: bordir besar di punggung"],"Jahit"],
+  [["sakti-kerah","Bordir emas di kerah hitam"],"Detail"],
+  [["sakti-kerah-dekat","Lis kuning rapi di tepi kerah"],"Detail"],
+  [["sakti-jadi","Satu jas selesai, siap dicek"],"Siap"],
+  [["sakti-tumpuk","Satu tim, hasil seragam semua"],"Siap"]
+].map(([it,st,c]) => fig(it,st,c)).join("");
+document.getElementById("other").innerHTML =
+  fig(["desain-hijau-kuning","Sketsa desain hijau tua dan kuning"],"Sketsa","big g") +
+  fig(["jahit-hijau-hitam","Jas jadi dengan bordir kuning di ekor"],"Jahit") +
+  `<div class="note"><h3>Sketsa dan hasil, sama persis</h3><p>Panel warna, list kuning, kancing, dan motif bordir di ekor jas mengikuti gambar yang sudah disetujui tim.</p></div>`;
+
+document.getElementById("designs").innerHTML = designs.map((d, n) =>
+  card(d, d[2]).replace("</button>", `<span class="num">Model ${String(n+1).padStart(2,"0")}</span></button>`)
+).join("");
+
+// WhatsApp links
+if (WA) {
+  const url = `https://wa.me/${WA}?text=${encodeURIComponent(WA_MSG)}`;
+  document.querySelectorAll(".js-wa").forEach(a => { a.href = url; a.target = "_blank"; a.rel = "noopener"; });
+  const t = WA.replace(/^62/, "0");
+  document.getElementById("waText").textContent = t.replace(/(\d{4})(\d{4})(\d+)/, "$1-$2-$3");
+}
+
+// Lightbox
+const lb = document.getElementById("lb"), im = document.getElementById("lbImg"), cp = document.getElementById("lbCap");
+let cur = 0, last = null;
+const show = i => { cur = (i + all.length) % all.length; im.src = `img/${all[cur][0]}.jpg`; im.alt = all[cur][1]; cp.textContent = all[cur][1]; };
+const open = i => { last = document.activeElement; show(i); lb.classList.add("on"); document.getElementById("lbX").focus(); };
+const close = () => { lb.classList.remove("on"); if (last) last.focus(); };
+document.addEventListener("click", e => { const c = e.target.closest(".card"); if (c) open(+c.dataset.i); });
+document.getElementById("lbX").onclick = close;
+document.getElementById("lbP").onclick = () => show(cur - 1);
+document.getElementById("lbN").onclick = () => show(cur + 1);
+lb.addEventListener("click", e => { if (e.target === lb) close(); });
+document.addEventListener("keydown", e => {
+  if (!lb.classList.contains("on")) return;
+  if (e.key === "Escape") close();
+  if (e.key === "ArrowLeft") show(cur - 1);
+  if (e.key === "ArrowRight") show(cur + 1);
+});
+}
+</script>
+</body>
+</html>
